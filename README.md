@@ -6,7 +6,7 @@ This repo hosts a ready-to-use macOS build of **cloned-jarvis** (`cloned-jarvis_
 
 ## Hi, I'm Aayush 👋
 
-I'm **Aayush** (GitHub: [@Aayushgurav20](https://github.com/Aayushgurav20)) — a builder who likes shipping fun, slightly chaotic, actually-useful tools. `mini-jarvis` is my little corner for sharing this Jarvis build so anyone can grab it and try it out.
+I'm **aayushgurav** (GitHub: [@Aayushgurav20](https://github.com/Aayushgurav20) · Instagram: [@aayushgurav_](https://instagram.com/aayushgurav_)) — a dev-in-progress with a Tony Stark mindset: if an idea hits, sleep is optional (yes, even for 4 days). `mini-jarvis` is my little corner for sharing this Jarvis build so anyone can grab it and try it out.
 
 ## What is Jarvis?
 
@@ -59,7 +59,7 @@ Jarvis can touch powerful stuff (screen, files, actions). Keep the safety defaul
 ## Credits
 
 - Built on the Jarvis / Roamies lineage (see the upstream cloned-jarvis project for full credits & license details).
-- Packaged & shared here by [@Aayushgurav20](https://github.com/Aayushgurav20).
+- Packaged & shared here by [aayushgurav](https://github.com/Aayushgurav20).
 
 ---
 *Made with curiosity, a bit of reverse-engineering, and zero intention of letting the robots win.* 🤖
