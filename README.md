@@ -2,7 +2,7 @@
 
 > A tiny repo with a big "hey computer, do the thing" energy.
 
-This repo hosts a ready-to-use macOS build of **cloned-jarvis** (`cloned-jarvis_0.2.12_aarch64.dmg`) — a desktop sidekick that listens, looks, and helps you get stuff done without making you wrestle your own mouse.
+This repo hosts ready-to-use macOS and Windows builds of **cloned-jarvis** — a desktop sidekick that listens, looks, and helps you get stuff done without making you wrestle your own mouse.
 
 ## Hi, I'm Aayush 👋
 
@@ -42,11 +42,21 @@ I popped open `cloned-jarvis_0.2.12_aarch64.dmg` with REA to see what we're actu
 ## What's in this repo
 
 - `cloned-jarvis_0.2.12_aarch64.dmg` — the macOS (Apple Silicon / aarch64) installer image.
+- `Jarvis-windows-x64-setup.exe` — the Windows (x64) installer.
 
 ## Install / Run (macOS)
 
 1. Download `cloned-jarvis_0.2.12_aarch64.dmg` from this repo.
 2. Open the DMG and drag **cloned-jarvis** into Applications.
+3. Launch it, grant the permissions it asks for (mic/speech/screen/folders) *only if you're comfortable*.
+4. Hook up your preferred model (Gemini / Claude / ChatGPT / local) and start talking.
+
+> Tip: local models need vision + tool calling and a decent context window (32k+).
+
+## Install / Run (Windows) 🪟
+
+1. Download `Jarvis-windows-x64-setup.exe` from this repo.
+2. Run the installer and follow the prompts.
 3. Launch it, grant the permissions it asks for (mic/speech/screen/folders) *only if you're comfortable*.
 4. Hook up your preferred model (Gemini / Claude / ChatGPT / local) and start talking.
 
