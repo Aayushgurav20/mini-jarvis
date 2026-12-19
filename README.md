@@ -70,6 +70,7 @@ Jarvis can touch powerful stuff (screen, files, actions). Keep the safety defaul
 
 - Built on the Jarvis / Roamies lineage (see the upstream cloned-jarvis project for full credits & license details).
 - Packaged & shared here by [aayushgurav](https://github.com/Aayushgurav20).
+- Inspired by the original Jarvis project by [EricTechPro](https://github.com/EricTechPro/jarvis).
 
 ---
 *Made with curiosity, a bit of reverse-engineering, and zero intention of letting the robots win.* 🤖
